@@ -8,7 +8,7 @@
      - الوقت (timestamp)
      - البيانات (data)
      - هاش الكتلة السابقة (previous_hash)
-     - nonce
+     
      - هاش الكتلة الحالي (hash)
    - دالة `calculate_hash()` لحساب هاش الكتلة.
    - دالة `mine_block(difficulty)` للتعدين.
@@ -21,7 +21,5 @@
    - دالة `blocks_explorer()` لاستعراض جميع الكتل.
 
 
-1. ثبّت بايثون 3.
-2. شغّل الكود:
-```bash
-python blockchain.py
+
+
